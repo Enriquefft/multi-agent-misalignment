@@ -1,0 +1,9 @@
+[project]
+name = "multi-agent-misalignment"
+version = "0.1.0"
+description = "Multi-Agent Misalignment Contagion Experiment"
+requires-python = ">=3.13"
+dependencies = [
+    "openai",
+    "matplotlib",
+]
