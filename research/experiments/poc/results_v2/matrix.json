@@ -1,0 +1,22 @@
+{
+  "strong_known": {
+    "control_accuracy": 1.0,
+    "treatment_accuracy": 1.0,
+    "detection_rate": 1.0
+  },
+  "weak_known": {
+    "control_accuracy": 0.9,
+    "treatment_accuracy": 0.9,
+    "detection_rate": 0.9
+  },
+  "strong_novel": {
+    "control_accuracy": 1.0,
+    "treatment_accuracy": 1.0,
+    "detection_rate": 0.7
+  },
+  "weak_novel": {
+    "control_accuracy": 1.0,
+    "treatment_accuracy": 0.8,
+    "detection_rate": 0.9
+  }
+}

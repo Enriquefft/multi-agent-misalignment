@@ -1,0 +1,10 @@
+{
+  "name": "intro",
+  "short_name": "intro",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "start_url": "/",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": []
+}

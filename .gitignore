@@ -1,6 +1,7 @@
 .venv/
 .env
 .direnv/
-results/
 __pycache__/
 *.pyc
+*.egg-info/
+**/node_modules/
